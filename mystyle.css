@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header{
+    background: #0d1b2a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.logo{
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.header-logo{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+nav{
+    background: #1b263b;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li{
+    margin: 0 15px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    background: #415a77;
+    border-radius: 5px;
+}
+
+.container{
+    display: flex;
+    margin: 20px;
+    gap: 20px;
+}
+
+.left-sidebar,
+.right-sidebar{
+    width: 20%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.left-sidebar ul{
+    list-style: none;
+}
+
+.left-sidebar ul li{
+    margin-bottom: 10px;
+}
+
+.left-sidebar ul li a{
+    text-decoration: none;
+    color: #0d1b2a;
+}
+
+main{
+    width: 60%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.hero{
+    background: linear-gradient(to right, #1b263b, #415a77);
+    color: white;
+    padding: 50px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.hero h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero button{
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #1b263b;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.hero button:hover{
+    background: #ddd;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td{
+    border: 1px solid #ccc;
+}
+
+th{
+    background: #1b263b;
+    color: white;
+}
+
+th, td{
+    padding: 12px;
+    text-align: center;
+}
+
+footer{
+    background: #0d1b2a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+@media(max-width: 768px){
+
+    .container{
+        flex-direction: column;
+    }
+
+    .left-sidebar,
+    .right-sidebar,
+    main{
+        width: 100%;
+    }
+
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .blog-card{
+        flex-direction: column;
+    }
+
+    .blog-card img{
+        width: 100%;
+    }
+
+    nav ul li{
+        margin: 10px 0;
+    }
+}
